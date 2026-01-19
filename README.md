@@ -14,13 +14,41 @@ A modern, lightweight, and secure real-time chat application built with PHP and 
 
 ## 🚀 How to Run
 
-1.  **Requirement**: You need PHP installed on your system.
-2.  Open a terminal in this folder.
-3.  Run the built-in PHP server:
+You can run this application easily on Windows, Mac, or Linux.
+
+### Prerequisites
+
+You need **PHP** installed on your computer.
+*   **Check if installed**: Open your terminal/command prompt and type:
+    ```bash
+    php -v
+    ```
+    If you see a version number (e.g., PHP 8.2), you are good to go!
+*   **If not installed**:
+    *   **Windows**: Run `winget install PHP.PHP.8.3` in PowerShell.
+    *   **Mac**: Run `brew install php` (if using Homebrew).
+    *   **Linux**: Run `sudo apt install php` (Ubuntu/Debian).
+
+### Option 1: Quick Start (Recommended)
+
+1.  Open your terminal or command prompt.
+2.  Navigate to the project folder:
+    ```bash
+    cd path/to/world-chat
+    ```
+3.  Start the built-in PHP development server:
     ```bash
     php -S localhost:8080
     ```
-4.  Open your browser to: [http://localhost:8080](http://localhost:8080)
+4.  Open your web browser and go to:
+    👉 **[http://localhost:8080](http://localhost:8080)**
+
+### Option 2: Using XAMPP / WAMP
+
+1.  Download and install XAMPP.
+2.  Copy the entire `world-chat` folder into the `htdocs` folder (usually `C:\xampp\htdocs`).
+3.  Start **Apache** from the XAMPP Control Panel.
+4.  Open your browser and visit: `http://localhost/world-chat`.
 
 ## 🔒 Private Rooms
 
