@@ -15,11 +15,12 @@ $user_timeout = 8; // Slightly tighter timeout for better tracking
 
 // Admin Config
 $env_file = __DIR__ . '/.env';
-$ADMIN_PASSWORD = 'althaf';
+$ADMIN_PASSWORD = 'CHANGE_THIS_IN_ENV_FILE'; // Secure default
 if (file_exists($env_file)) {
     $env = parse_ini_file($env_file);
-    if (isset($env['ADMIN_PASSWORD']))
+    if (isset($env['ADMIN_PASSWORD'])) {
         $ADMIN_PASSWORD = $env['ADMIN_PASSWORD'];
+    }
 }
 
 // Init Check (Lightweight)
